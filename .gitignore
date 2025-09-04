@@ -1,0 +1,13 @@
+# Environment variables - API Key එක ignore කරන්න
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated files - App එකෙන් හැදෙන PDF සහ text files
+*.pdf
+*.txt
+
+# VS Code specific files
+.vscode/
